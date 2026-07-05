@@ -41,3 +41,4 @@ export function processTranscription(fileName: string): TranscriptSegment[] {
   return segments.map((s) => ({ ...s }));
 }
 // hmm
+// fix later
