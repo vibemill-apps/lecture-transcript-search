@@ -40,3 +40,4 @@ export function processTranscription(fileName: string): TranscriptSegment[] {
   const segments = sampleTranscripts[fileName] || sampleTranscripts["default"];
   return segments.map((s) => ({ ...s }));
 }
+// hmm
